@@ -9,35 +9,35 @@ labels:
 options:
 - version: '3.15'
   eol: '2031-10-31T00:00:00+00:00'
-  tag: 3.15-r11
-  digest: sha256:751f5d964578240077b94eefbd3f5fa074a91ad9eb429d576433edd92912b538
-  devTag: 3.15-dev-r11
-  devDigest: sha256:de0c241cd9771282dbd5ed7637fbb95e228ce9783404da7be32afcada2978d4e
+  tag: 3.15-r12
+  digest: sha256:db886a293234aff6367d5f68cd6affc912a99df05cb8fcd8785a71485e45fa19
+  devTag: 3.15-dev-r12
+  devDigest: sha256:664082448227d4d5d09308778e964478ea2fdc649fd6f2bfee527a5f6fc52364
 - version: '3.14'
   default: true
   eol: '2030-10-31T00:00:00+00:00'
-  tag: 3.14-r11
-  digest: sha256:ac1fc56dfeded404d1196be2360d7b002121a88fb68d187d594ce66da632dc0a
-  devTag: 3.14-dev-r11
-  devDigest: sha256:459ff8e081902aaa6415cd1a165c9c1c1f687ba59e7ab12fd1034046e8eed50f
+  tag: 3.14-r12
+  digest: sha256:6f201fa256f4eb190db574dd5127f47b6d3d21da26175d0fed09bbb0fd57c778
+  devTag: 3.14-dev-r12
+  devDigest: sha256:0778a5239fa9e80f2534839bfba7095508955a64077a64e5a92429c6f23f4d31
 - version: '3.13'
   eol: '2029-10-31T00:00:00+00:00'
-  tag: 3.13-r11
-  digest: sha256:bb9fc14f6308c5e601b119a67f1b93b868b1c108842883fce1935a365347c57b
-  devTag: 3.13-dev-r11
-  devDigest: sha256:278b77a1f48e9b20a32c4c41f5eac5d3e89919d16776f955fd8ef3598d44f9fd
+  tag: 3.13-r12
+  digest: sha256:6a684ad430b807053c7456b73478dd68e06ca68ff1c5373dab525802f9d51b98
+  devTag: 3.13-dev-r12
+  devDigest: sha256:6edf88976ac43d2d1dda5cbb0f3245e3b28ece9f80c7edcc20e14a109fdef068
 - version: '3.12'
   eol: '2028-10-31T00:00:00+00:00'
-  tag: 3.12-r11
-  digest: sha256:648ff120ae253f2a4a6453da073d31998682fb0e78df4d270748bbe64a76488b
-  devTag: 3.12-dev-r11
-  devDigest: sha256:b00bd274ac2e4af33e480e5f347cb6e593d9f67ad163c78209618808bfe1586a
+  tag: 3.12-r12
+  digest: sha256:d57de5e953cbd1b06c8ef29a036a30ff9b89c4bf0b98875c69eb1ca2505277c3
+  devTag: 3.12-dev-r12
+  devDigest: sha256:b6dafe891ea90cf9510d712d4ef57e8c2c0d851be740acd34d23e986728311fd
 - version: '3.11'
   eol: '2027-10-31T00:00:00+00:00'
-  tag: 3.11-r11
-  digest: sha256:e633c2a00eafbdc54ece8889618e4f837f05c72b1cf46dab650cf8a58e39e155
-  devTag: 3.11-dev-r11
-  devDigest: sha256:d467997fb94d198dee1aa42b0ad1772ff91338b896a75ba47afe2d7d0756bb76
+  tag: 3.11-r12
+  digest: sha256:e1951f8203338ef7c3e339d4ebeb48d52efe11d046846dded6cffdf27fce8175
+  devTag: 3.11-dev-r12
+  devDigest: sha256:6f0db121834615a6db79fc31e203dd3c85ba737abfa6e295fb050df69952de65
 - version: '3.10'
   eol: '2026-10-01T00:00:00+00:00'
   tag: 3.10-r2
